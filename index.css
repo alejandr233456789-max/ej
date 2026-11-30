@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tacus de perro</title>
+    <link rel="stylesheet" href="ale.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>TACUS DE PERRO</h1>
+        <p>tacus de perro</p>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#tacus_de_cabeza_de_perro">tacus de cabeza de perro</a>
+        <a href="#servicio_a_domicilio">servicio a domicilio</a>
+        <a href="#promociones">Promociones</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <section id="inicio" class="bienvenida">
+            <h2>¡Bienvenido a Tacus de perro!</h2>
+            <p>
+                Somos una sucursal dedicada a vender los mejores tacus de perro que no encontraras ni en china.
+            </p>
+
+            <img src="https://cdn.sanity.io/images/xhhnkk4g/production/a9b6030a5ff0963ae3128aad416ee1d2aa460eaa-1080x720.webp?w=828&q=65&fit=clip&auto=format"
+                 alt="ricos_tacus_de_cabeza_de_perro">
+        </section>
+
+        <!-- DESTINOS -->
+        <section id="tacus de perro">
+            <h2>Nuestras promociones</h2>
+
+            <div class="contenedor">
+                <div class="tarjeta">
+                    <img src="https://editorialtelevisa.brightspotcdn.com/dims4/default/136ebf1/2147483647/strip/true/crop/400x400+100+0/resize/1000x1000!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-editorial-televisa.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fwp-content%2Fuploads%2F2019%2F06%2Ftacos-de-canasta-de-chicharron.jpg"
+                         alt="mejor_platillo">
+                    <h3>nuestro mejor platillo</h3>
+                    <p>Disfruta del los mejores tacus.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <img src="https://www.cardamomo.news/__export/1694803175540/sites/debate/img/2023/09/15/aguas_frescas_mexicanas.png_554688468.png"
+                         alt="variedad_de_bebidas">
+                    <h3>variedad de bebidas</h3>
+                    <p>si no te gustan los tacus de perro ven y disfruta de una bebida refrescante.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <img src="https://assets-guacamole.radioformula.com.mx/__export/1784695940739/sites/formula/img/2026/07/22/parrillas-puesto-tacos-chon-en-tepito-cdmx.jpg_1909828379.jpg"
+                         alt="comunidad_amable">
+                    <h3>comunidad amable<h3>
+                    <p>ven, disfruta y has amigos.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAQUETES -->
+        <section id="paquetes" class="paquetes">
+            <h2>Paquetes de tacus</h2>
+
+            <h3>Paquete Familiar</h3>
+            <p>50 tacus en $150 para toda la familia.</p>
+
+            <h3>Paquete Romántico</h3>
+            <p>30 tacos en $100 para parejas.</p>
+
+            <h3>Paquete para llevar</h3>
+            <p>10 tacoa + refresco por $70.</p>
+        </section>
+
+        <!-- PROMOCIONES -->
+        <section id="promociones">
+            <h2>¡Promociones especiales!</h2>
+            <p>
+                Aprovecha nuestras promociones y conciente a tu paladar.
+            </p>
+            <h3>¡come, conoce nuevos sabores y disfruta!</h3>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto">
+            <h2>Contáctanos</h2>
+            <p>Teléfono: 311 701 2626</p>
+            <p>Correo: contacto@tacusdprro.com</p>
+            <p>Dirección: Tepic, Nayarit, lomas jodido de tepic.</p>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>tacus de perro</p>
+
+        <p>
+            Síguenos en nuestras redes sociales:
+        </p>
+
+        <div class="redes">
+            <a href="https://www.facebook.com/">Facebook</a>
+            <a href="https://www.instagram.com/">Instagram</a>
+            <a href="https://www.youtube.com/">YouTube</a>
+        </div>
+
+        <p>Teléfono general: 311 000 0000</p>
+
+        <hr>
+
+        <p>Elaborada por Acme Diseño WEB Empresa</p>
+        <p>© 2026 Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
